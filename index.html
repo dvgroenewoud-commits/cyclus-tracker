@@ -36,7 +36,6 @@ input:focus, select:focus, textarea:focus { border-color: var(--paars); }
 textarea { min-height: 60px; resize: vertical; }
 .rij2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 
-/* Klachten */
 .klacht-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
 .klacht-btn { padding: 10px; border: 2px solid var(--lichtpaars); border-radius: 10px; background: var(--zachtpaars); cursor: pointer; font-size: .82em; text-align: center; transition: all .2s; color: var(--tekst); }
 .klacht-btn.actief { background: var(--paars); border-color: var(--paars); color: #fff; font-weight: 600; }
@@ -46,24 +45,20 @@ textarea { min-height: 60px; resize: vertical; }
 .int-btn { flex: 1; padding: 6px; border: 2px solid var(--lichtpaars); border-radius: 8px; background: #fff; cursor: pointer; font-size: .78em; text-align: center; color: var(--grijs); transition: all .2s; }
 .int-btn.actief { background: var(--lichtpaars); border-color: var(--paars); color: var(--tekst); font-weight: 600; }
 
-/* Schaal slider */
 .schaal-wrapper { margin-bottom: 14px; }
 .schaal-labels { display: flex; justify-content: space-between; font-size: .72em; color: var(--grijs); margin-bottom: 4px; }
 .schaal-slider { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 3px; background: linear-gradient(to right, var(--paars) 0%, var(--paars) 50%, #e0c8f0 50%, #e0c8f0 100%); outline: none; margin-bottom: 6px; border: none; padding: 0; }
 .schaal-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; background: var(--paars); cursor: pointer; box-shadow: 0 2px 6px rgba(155,89,182,.4); border: 2px solid #fff; }
 .schaal-waarde { text-align: center; font-size: 1.3em; font-weight: 700; color: var(--paars); }
 
-/* Multi-select chips */
 .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 10px; }
 .chip { padding: 7px 13px; border: 2px solid var(--lichtpaars); border-radius: 20px; background: var(--zachtpaars); cursor: pointer; font-size: .8em; color: var(--tekst); transition: all .2s; white-space: nowrap; }
 .chip.actief { background: var(--paars); border-color: var(--paars); color: #fff; font-weight: 600; }
 
-/* Buttons */
 .btn-primair { width: 100%; padding: 13px; background: linear-gradient(135deg, var(--paars), #7d3c98); color: #fff; border: none; border-radius: 12px; font-size: .95em; font-weight: 700; cursor: pointer; box-shadow: 0 4px 12px rgba(155,89,182,.3); transition: transform .1s; margin-top: 4px; }
 .btn-primair:active { transform: scale(.98); }
 .btn-secundair { width: 100%; padding: 10px; background: var(--zachtpaars); color: var(--paars); border: 2px solid var(--lichtpaars); border-radius: 12px; font-size: .88em; font-weight: 600; cursor: pointer; transition: all .2s; margin-top: 6px; }
 
-/* Medicatie */
 .med-item { display: flex; gap: 8px; align-items: flex-start; background: var(--zachtpaars); border-radius: 10px; padding: 10px; margin-bottom: 8px; }
 .med-item-info { flex: 1; font-size: .85em; }
 .med-item-naam { font-weight: 700; }
@@ -71,7 +66,6 @@ textarea { min-height: 60px; resize: vertical; }
 .med-verwijder { background: none; border: none; color: #ddd; cursor: pointer; font-size: 1.1em; padding: 2px 5px; }
 .med-verwijder:hover { color: var(--rood); }
 
-/* Pil toggle */
 .toggle-schakelaar { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
 .schakelaar { position: relative; display: inline-block; width: 46px; height: 26px; }
 .schakelaar input { opacity: 0; width: 0; height: 0; }
@@ -81,7 +75,6 @@ input:checked + .schuif { background: var(--paars); }
 input:checked + .schuif:before { transform: translateX(20px); }
 .schakelaar-label { font-size: .88em; font-weight: 600; }
 
-/* Overzicht */
 .voorspelling-box { background: linear-gradient(135deg, var(--paars), #7d3c98); color: #fff; border-radius: 16px; padding: 18px; text-align: center; margin-bottom: 12px; box-shadow: 0 4px 16px rgba(155,89,182,.3); }
 .voorspelling-box .groot { font-size: 1.9em; font-weight: 700; margin: 6px 0; }
 .voorspelling-box .klein { font-size: .83em; opacity: .85; }
@@ -96,11 +89,11 @@ input:checked + .schuif:before { transform: translateX(20px); }
 .info-rij:last-child { border-bottom: none; }
 .info-rij .waarde { font-weight: 700; color: var(--paars); text-align: right; max-width: 60%; }
 .melding { background: #e8f8f5; border-left: 4px solid var(--groen); border-radius: 8px; padding: 9px 13px; font-size: .83em; color: var(--groen); margin-bottom: 10px; }
+.melding.info { background: var(--zachtpaars); border-color: var(--paars); color: var(--paars); }
 .badge { display: inline-block; background: var(--zachtpaars); color: var(--paars); border-radius: 20px; padding: 2px 9px; font-size: .76em; font-weight: 600; margin: 2px; }
 .badge.rood { background: #fadbd8; color: var(--rood); }
 .badge.groen { background: #e8f8f5; color: var(--groen); }
 
-/* Welzijn weergave */
 .welzijn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
 .welzijn-kaartje { background: var(--zachtpaars); border-radius: 10px; padding: 10px; }
 .welzijn-label { font-size: .72em; color: var(--grijs); margin-bottom: 4px; }
@@ -108,579 +101,10 @@ input:checked + .schuif:before { transform: translateX(20px); }
 .schaal-balk { height: 6px; border-radius: 3px; background: #e0c8f0; margin-top: 5px; overflow: hidden; }
 .schaal-balk-inner { height: 100%; border-radius: 3px; background: var(--paars); }
 
-/* Kalender */
 .kalender-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
 .nav-btn { background: var(--zachtpaars); border: none; border-radius: 8px; padding: 7px 12px; cursor: pointer; font-size: .95em; color: var(--paars); font-weight: 700; }
 .kalender-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; text-align: center; }
 .dag-header { font-size: .68em; font-weight: 700; color: var(--grijs); padding: 4px 0; }
 .dag { aspect-ratio: 1; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .8em; cursor: default; position: relative; }
 .dag.leeg { visibility: hidden; }
-.dag.menstruatie { background: #fadbd8; color: #c0392b; font-weight: 700; }
-.dag.voorspeld { background: #f5cba7; color: var(--oranje); font-weight: 700; }
-.dag.ovulatie { background: #a9dfbf; color: var(--groen); font-weight: 700; }
-.dag.vruchtbaar { background: #d5f5e3; color: var(--groen); }
-.dag.vandaag { outline: 2px solid var(--paars); }
-.dag.heeft-data::after { content: ''; position: absolute; bottom: 2px; left: 50%; transform: translateX(-50%); width: 4px; height: 4px; border-radius: 50%; background: var(--paars); }
-.legenda { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
-.leg-item { display: flex; align-items: center; gap: 4px; font-size: .72em; }
-.leg-kleur { width: 13px; height: 13px; border-radius: 50%; }
-
-/* Geschiedenis */
-.sectie-tab { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
-.sectie-tab-btn { flex: 1; min-width: 70px; padding: 8px 4px; border: 2px solid var(--lichtpaars); border-radius: 10px; background: var(--zachtpaars); color: var(--grijs); font-size: .78em; font-weight: 600; cursor: pointer; text-align: center; transition: all .2s; }
-.sectie-tab-btn.actief { background: var(--paars); border-color: var(--paars); color: #fff; }
-.cyclus-item { background: #fff; border-radius: 14px; padding: 13px; margin-bottom: 9px; box-shadow: 0 2px 8px rgba(155,89,182,.1); }
-.cyclus-item-top { display: flex; justify-content: space-between; align-items: flex-start; }
-.cyclus-datum { font-weight: 700; font-size: .92em; }
-.cyclus-info { font-size: .78em; color: var(--grijs); margin-top: 3px; }
-.delete-btn { background: none; border: none; cursor: pointer; color: #ddd; font-size: 1.1em; padding: 2px 5px; }
-.delete-btn:hover { color: var(--rood); }
-.leeg-melding { text-align: center; color: var(--grijs); padding: 28px; font-size: .88em; }
-.med-dag-item { background: #fff; border-radius: 12px; padding: 12px; margin-bottom: 8px; box-shadow: 0 2px 8px rgba(155,89,182,.08); }
-.med-dag-datum { font-weight: 700; font-size: .88em; margin-bottom: 6px; color: var(--paars); }
-.med-entry { display: flex; justify-content: space-between; align-items: center; font-size: .82em; padding: 4px 0; border-bottom: 1px solid var(--zachtpaars); }
-.med-entry:last-child { border-bottom: none; }
-</style>
-</head>
-<body>
-
-<header>
-  <h1>🌸 Cyclus Tracker</h1>
-  <p>Cyclus · Welzijn · Medicatie · Pil</p>
-</header>
-
-<div class="tabs">
-  <div class="tab actief" onclick="toonTab('invoer',this)">📝 Invoer</div>
-  <div class="tab" onclick="toonTab('overzicht',this)">📊 Overzicht</div>
-  <div class="tab" onclick="toonTab('kalender',this)">📅 Kalender</div>
-  <div class="tab" onclick="toonTab('geschiedenis',this)">🕓 Geschiedenis</div>
-</div>
-
-<!-- ══ TAB: INVOER ══════════════════════════════════════════ -->
-<div id="tab-invoer" class="sectie actief">
-
-  <!-- Cyclus -->
-  <div class="kaart">
-    <h2>🌸 Menstruatie</h2>
-    <div class="rij2">
-      <div><label>Startdatum</label><input type="date" id="invoer-start"></div>
-      <div><label>Einddatum</label><input type="date" id="invoer-eind"></div>
-    </div>
-    <label>Cycluslengte (dagen)</label>
-    <input type="number" id="cyclus-lengte" value="28" min="20" max="45">
-  </div>
-
-  <!-- Klachten -->
-  <div class="kaart">
-    <h2>💊 Klachten</h2>
-    <div class="klacht-grid">
-      <div class="klacht-btn" id="btn-buik" onclick="toggleKlacht('buik')">🤕 Buikpijn</div>
-      <div class="klacht-btn" id="btn-stemming" onclick="toggleKlacht('stemming')">😤 Stemming</div>
-      <div class="klacht-btn" id="btn-vermoeid" onclick="toggleKlacht('vermoeid')">😴 Vermoeidheid</div>
-    </div>
-    <div id="int-buik" class="intensiteit-sectie">
-      <label style="font-size:.8em;color:var(--grijs)">Intensiteit buikpijn</label>
-      <div class="int-btns">
-        <div class="int-btn actief" onclick="setInt('buik','licht',this)">Licht</div>
-        <div class="int-btn" onclick="setInt('buik','matig',this)">Matig</div>
-        <div class="int-btn" onclick="setInt('buik','hevig',this)">Hevig</div>
-      </div>
-    </div>
-    <div id="int-stemming" class="intensiteit-sectie">
-      <label style="font-size:.8em;color:var(--grijs)">Intensiteit stemming</label>
-      <div class="int-btns">
-        <div class="int-btn actief" onclick="setInt('stemming','licht',this)">Licht</div>
-        <div class="int-btn" onclick="setInt('stemming','matig',this)">Matig</div>
-        <div class="int-btn" onclick="setInt('stemming','hevig',this)">Hevig</div>
-      </div>
-    </div>
-    <div id="int-vermoeid" class="intensiteit-sectie">
-      <label style="font-size:.8em;color:var(--grijs)">Intensiteit vermoeidheid</label>
-      <div class="int-btns">
-        <div class="int-btn actief" onclick="setInt('vermoeid','licht',this)">Licht</div>
-        <div class="int-btn" onclick="setInt('vermoeid','matig',this)">Matig</div>
-        <div class="int-btn" onclick="setInt('vermoeid','hevig',this)">Hevig</div>
-      </div>
-    </div>
-    <label>Notitie (optioneel)</label>
-    <textarea id="cyclus-notitie" placeholder="Bijv. extra zwaar, onregelmatig..."></textarea>
-  </div>
-
-  <!-- ── WELZIJN ──────────────────────────────────────────── -->
-  <div class="kaart">
-    <h2>🌿 Welzijn <span class="optioneel">(optioneel)</span></h2>
-
-    <!-- 1. Fysiek -->
-    <label>1. Hoe voel ik mij fysiek?</label>
-    <div class="schaal-wrapper">
-      <div class="schaal-labels"><span>😴 Moe (0)</span><span>⚡ Supersterk (10)</span></div>
-      <input type="range" class="schaal-slider" id="fysiek-schaal" min="0" max="10" value="5" oninput="updateSchaal('fysiek',this.value)">
-      <div class="schaal-waarde" id="fysiek-waarde">5</div>
-    </div>
-
-    <!-- 2. Mentaal -->
-    <label style="margin-bottom:8px">2. Hoe voel ik mij mentaal?</label>
-    <div class="chips" id="mentaal-chips">
-      <div class="chip" onclick="toggleChip(this,'mentaal','Verward')">🌀 Verward</div>
-      <div class="chip" onclick="toggleChip(this,'mentaal','Neerslachtig')">😔 Neerslachtig</div>
-      <div class="chip" onclick="toggleChip(this,'mentaal','Scherp')">🎯 Scherp</div>
-      <div class="chip" onclick="toggleChip(this,'mentaal','To the point')">✅ To the point</div>
-      <div class="chip" onclick="toggleChip(this,'mentaal','Overal en nergens')">💭 Overal en nergens</div>
-      <div class="chip" onclick="toggleChip(this,'mentaal','Zin in actie')">🚀 Zin in actie</div>
-    </div>
-
-    <!-- 3. Emotioneel -->
-    <label style="margin-bottom:8px">3. Hoe voel ik mij emotioneel?</label>
-    <div class="chips" id="emotioneel-chips">
-      <div class="chip" onclick="toggleChip(this,'emotioneel','Prikkelbaar')">😠 Prikkelbaar</div>
-      <div class="chip" onclick="toggleChip(this,'emotioneel','Huilerig')">😢 Huilerig</div>
-      <div class="chip" onclick="toggleChip(this,'emotioneel','Super happy')">😄 Super happy</div>
-      <div class="chip" onclick="toggleChip(this,'emotioneel','Stabiel')">😌 Stabiel</div>
-      <div class="chip" onclick="toggleChip(this,'emotioneel','Moodswings')">🎢 Moodswings</div>
-      <div class="chip" onclick="toggleChip(this,'emotioneel','Rustig')">🧘 Rustig</div>
-      <div class="chip" onclick="toggleChip(this,'emotioneel','Kalm')">🌊 Kalm</div>
-    </div>
-
-    <!-- 4. Behoefte -->
-    <label style="margin-bottom:8px">4. Waar heb ik behoefte aan?</label>
-    <div class="chips" id="behoefte-chips">
-      <div class="chip" onclick="toggleChip(this,'behoefte','Connecten met mensen')">🤝 Connecten</div>
-      <div class="chip" onclick="toggleChip(this,'behoefte','Liever alleen')">🚪 Liever alleen</div>
-      <div class="chip" onclick="toggleChip(this,'behoefte','Warm bad')">🛁 Warm bad</div>
-      <div class="chip" onclick="toggleChip(this,'behoefte','Goed gesprek')">💬 Goed gesprek</div>
-    </div>
-  </div>
-
-  <button class="btn-primair" onclick="slaanOpCyclus()">✅ Opslaan</button>
-  <div style="height:12px"></div>
-
-  <!-- Pil -->
-  <div class="kaart">
-    <h2>🩺 Anticonceptiepil</h2>
-    <div class="toggle-schakelaar">
-      <label class="schakelaar"><input type="checkbox" id="pil-aan" onchange="pilToggle()"><span class="schuif"></span></label>
-      <span class="schakelaar-label">Ik gebruik de pil</span>
-    </div>
-    <div id="pil-instellingen" style="display:none">
-      <label>Type pil</label>
-      <input type="text" id="pil-type" placeholder="Bijv. Microgynon, Yasmin...">
-      <div class="toggle-schakelaar">
-        <label class="schakelaar"><input type="checkbox" id="pil-stopweek"><span class="schuif"></span></label>
-        <span class="schakelaar-label">Met stopweek (7 dagen)</span>
-      </div>
-      <label>Innamemoment</label>
-      <select id="pil-tijdstip"><option>Ochtend</option><option>Middag</option><option>Avond</option><option>Wisselend</option></select>
-      <button class="btn-secundair" onclick="slaanOpPilInstellingen()">💾 Pilinstellingen opslaan</button>
-    </div>
-    <div id="pil-vandaag-sectie" style="display:none; margin-top:10px;">
-      <label>Pil vandaag genomen?</label>
-      <div style="display:flex;gap:8px;margin-top:4px;">
-        <button class="btn-secundair" style="margin:0" onclick="registreerPil('genomen')">✅ Ja</button>
-        <button class="btn-secundair" style="margin:0;border-color:var(--rood);color:var(--rood);" onclick="registreerPil('gemist')">❌ Gemist</button>
-      </div>
-      <div id="pil-vandaag-status" style="margin-top:8px;font-size:.83em;color:var(--grijs);"></div>
-    </div>
-  </div>
-
-  <!-- Medicatie -->
-  <div class="kaart">
-    <h2>💊 Medicatie vandaag</h2>
-    <label>Medicijnnaam</label>
-    <input type="text" id="med-naam" placeholder="Bijv. Ibuprofen, Paracetamol...">
-    <div class="rij2">
-      <div><label>Dosering</label><input type="text" id="med-dosering" placeholder="Bijv. 400mg"></div>
-      <div>
-        <label>Tijdstip</label>
-        <select id="med-tijdstip"><option>Ochtend</option><option>Middag</option><option>Avond</option><option>Nacht</option></select>
-      </div>
-    </div>
-    <label>Reden (optioneel)</label>
-    <input type="text" id="med-reden" placeholder="Bijv. pijnstilling, krampen...">
-    <button class="btn-secundair" onclick="voegMedicatieToe()">➕ Voeg medicatie toe</button>
-    <div id="med-lijst-vandaag" style="margin-top:10px;"></div>
-    <button class="btn-primair" style="margin-top:8px;" onclick="slaanOpMedicatie()">✅ Medicatie opslaan</button>
-  </div>
-</div>
-
-<!-- ══ TAB: OVERZICHT ══════════════════════════════════════ -->
-<div id="tab-overzicht" class="sectie">
-  <div id="overzicht-inhoud"><div class="leeg-melding">📝 Voeg eerst een cyclus in via "Invoer".</div></div>
-</div>
-
-<!-- ══ TAB: KALENDER ══════════════════════════════════════ -->
-<div id="tab-kalender" class="sectie">
-  <div class="kaart">
-    <div class="kalender-header">
-      <button class="nav-btn" onclick="vorigeKalMaand()">◀</button>
-      <strong id="kal-titel"></strong>
-      <button class="nav-btn" onclick="volgendeKalMaand()">▶</button>
-    </div>
-    <div class="kalender-grid" id="kal-grid"></div>
-    <div class="legenda">
-      <div class="leg-item"><div class="leg-kleur" style="background:#fadbd8"></div>Menstruatie</div>
-      <div class="leg-item"><div class="leg-kleur" style="background:#f5cba7"></div>Voorspeld</div>
-      <div class="leg-item"><div class="leg-kleur" style="background:#a9dfbf"></div>Ovulatie</div>
-      <div class="leg-item"><div class="leg-kleur" style="background:#d5f5e3"></div>Vruchtbaar</div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ TAB: GESCHIEDENIS ═══════════════════════════════════ -->
-<div id="tab-geschiedenis" class="sectie">
-  <div class="sectie-tab">
-    <div class="sectie-tab-btn actief" onclick="toonGeschTab('cycli',this)">🌸 Cycli</div>
-    <div class="sectie-tab-btn" onclick="toonGeschTab('welzijn',this)">🌿 Welzijn</div>
-    <div class="sectie-tab-btn" onclick="toonGeschTab('medicatie',this)">💊 Medicatie</div>
-    <div class="sectie-tab-btn" onclick="toonGeschTab('pil',this)">🩺 Pil</div>
-  </div>
-  <div id="gesch-cycli"></div>
-  <div id="gesch-welzijn" style="display:none"></div>
-  <div id="gesch-medicatie" style="display:none"></div>
-  <div id="gesch-pil" style="display:none"></div>
-</div>
-
-<script>
-// ── State ─────────────────────────────────────────────────
-let cycli     = JSON.parse(localStorage.getItem('ct_cycli')      || '[]');
-let medicatie = JSON.parse(localStorage.getItem('ct_medicatie')  || '{}');
-let pilLog    = JSON.parse(localStorage.getItem('ct_pil_log')    || '{}');
-let pilConfig = JSON.parse(localStorage.getItem('ct_pil_config') || 'null');
-let welzijn   = JSON.parse(localStorage.getItem('ct_welzijn')    || '{}'); // {datum: {fysiek, mentaal[], emotioneel[], behoefte[]}}
-
-let tijdelijkeMed = [];
-let gesKlachten = {};
-let welzijnData = { fysiek: 5, mentaal: [], emotioneel: [], behoefte: [] };
-let kalDatum = new Date();
-
-function bewaar() {
-  localStorage.setItem('ct_cycli',      JSON.stringify(cycli));
-  localStorage.setItem('ct_medicatie',  JSON.stringify(medicatie));
-  localStorage.setItem('ct_pil_log',    JSON.stringify(pilLog));
-  localStorage.setItem('ct_pil_config', JSON.stringify(pilConfig));
-  localStorage.setItem('ct_welzijn',    JSON.stringify(welzijn));
-}
-
-// ── Hulp ─────────────────────────────────────────────────
-const vandaagStr = () => datStr(new Date());
-function datStr(d) { return d.toISOString().split('T')[0]; }
-function parseDat(s) { const [y,m,d]=s.split('-').map(Number); return new Date(y,m-1,d); }
-function addD(d,n) { const r=new Date(d); r.setDate(r.getDate()+n); return r; }
-function dagVerschil(a,b) { return Math.round((b-a)/86400000); }
-function nlDatum(s, opt) { return parseDat(s).toLocaleDateString('nl-NL', opt||{day:'numeric',month:'long',year:'numeric'}); }
-
-// ── Tabs ──────────────────────────────────────────────────
-function toonTab(naam, el) {
-  document.querySelectorAll('.sectie').forEach(s=>s.classList.remove('actief'));
-  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('actief'));
-  document.getElementById('tab-'+naam).classList.add('actief');
-  if(el) el.classList.add('actief');
-  if(naam==='overzicht')    renderOverzicht();
-  if(naam==='kalender')     renderKalender();
-  if(naam==='geschiedenis') { renderCycliGesch(); renderWelzijnGesch(); renderMedGesch(); renderPilGesch(); }
-}
-
-function toonTabDirect(naam) {
-  const idx = {invoer:0,overzicht:1,kalender:2,geschiedenis:3}[naam];
-  toonTab(naam, document.querySelectorAll('.tab')[idx]);
-}
-
-function toonGeschTab(naam, el) {
-  ['cycli','welzijn','medicatie','pil'].forEach(n => document.getElementById('gesch-'+n).style.display='none');
-  document.querySelectorAll('.sectie-tab-btn').forEach(b=>b.classList.remove('actief'));
-  document.getElementById('gesch-'+naam).style.display='block';
-  if(el) el.classList.add('actief');
-}
-
-// ── Klachten ─────────────────────────────────────────────
-function toggleKlacht(k) {
-  const btn=document.getElementById('btn-'+k), sec=document.getElementById('int-'+k);
-  if(gesKlachten[k]) { delete gesKlachten[k]; btn.classList.remove('actief'); sec.classList.remove('zichtbaar'); }
-  else { gesKlachten[k]='licht'; btn.classList.add('actief'); sec.classList.add('zichtbaar'); }
-}
-function setInt(k,niveau,el) {
-  gesKlachten[k]=niveau;
-  el.closest('.int-btns').querySelectorAll('.int-btn').forEach(b=>b.classList.remove('actief'));
-  el.classList.add('actief');
-}
-
-// ── Welzijn ───────────────────────────────────────────────
-function updateSchaal(type, waarde) {
-  welzijnData[type] = parseInt(waarde);
-  document.getElementById(type+'-waarde').textContent = waarde;
-  // Kleur slider gradient aanpassen
-  const slider = document.getElementById(type+'-schaal');
-  const pct = waarde * 10;
-  slider.style.background = `linear-gradient(to right, var(--paars) 0%, var(--paars) ${pct}%, #e0c8f0 ${pct}%, #e0c8f0 100%)`;
-}
-
-function toggleChip(el, categorie, waarde) {
-  el.classList.toggle('actief');
-  if(el.classList.contains('actief')) {
-    if(!welzijnData[categorie].includes(waarde)) welzijnData[categorie].push(waarde);
-  } else {
-    welzijnData[categorie] = welzijnData[categorie].filter(v=>v!==waarde);
-  }
-}
-
-function heeftWelzijnData() {
-  return welzijnData.mentaal.length > 0 || welzijnData.emotioneel.length > 0 ||
-         welzijnData.behoefte.length > 0 || welzijnData.fysiek !== 5;
-}
-
-// ── Cyclus opslaan ────────────────────────────────────────
-function slaanOpCyclus() {
-  const start  = document.getElementById('invoer-start').value;
-  const eind   = document.getElementById('invoer-eind').value;
-  const lengte = parseInt(document.getElementById('cyclus-lengte').value);
-  const notitie= document.getElementById('cyclus-notitie').value.trim();
-
-  if(!start) { alert('Vul een startdatum in.'); return; }
-  if(isNaN(lengte)||lengte<20||lengte>45) { alert('Cycluslengte moet 20–45 dagen zijn.'); return; }
-
-  let duur = 5;
-  if(eind && eind >= start) duur = dagVerschil(parseDat(start), parseDat(eind)) + 1;
-
-  const bestaatAl = cycli.find(c=>c.datum===start);
-  if(bestaatAl && !confirm('Er is al een cyclus op deze datum. Overschrijven?')) return;
-  if(bestaatAl) cycli = cycli.filter(c=>c.datum!==start);
-
-  cycli.push({ datum:start, eind:eind||'', lengte, duur, klachten:{...gesKlachten}, notitie });
-  cycli.sort((a,b)=>a.datum.localeCompare(b.datum));
-
-  // Welzijn opslaan als iets is ingevuld
-  if(heeftWelzijnData()) {
-    welzijn[start] = { ...welzijnData };
-  }
-
-  bewaar();
-
-  // Reset
-  gesKlachten = {};
-  welzijnData = { fysiek:5, mentaal:[], emotioneel:[], behoefte:[] };
-  document.querySelectorAll('.klacht-btn').forEach(b=>b.classList.remove('actief'));
-  document.querySelectorAll('.intensiteit-sectie').forEach(d=>d.classList.remove('zichtbaar'));
-  document.querySelectorAll('.chip').forEach(c=>c.classList.remove('actief'));
-  document.getElementById('cyclus-notitie').value='';
-  const slider = document.getElementById('fysiek-schaal');
-  slider.value=5; updateSchaal('fysiek',5);
-
-  alert('✅ Opgeslagen!');
-  toonTabDirect('overzicht');
-}
-
-// ── Pil ──────────────────────────────────────────────────
-function pilToggle() {
-  const aan = document.getElementById('pil-aan').checked;
-  document.getElementById('pil-instellingen').style.display = aan ? 'block' : 'none';
-  document.getElementById('pil-vandaag-sectie').style.display = (aan && pilConfig) ? 'block' : 'none';
-}
-function slaanOpPilInstellingen() {
-  pilConfig = { type: document.getElementById('pil-type').value.trim()||'Onbekend', stopweek: document.getElementById('pil-stopweek').checked, tijdstip: document.getElementById('pil-tijdstip').value };
-  bewaar();
-  document.getElementById('pil-vandaag-sectie').style.display='block';
-  alert('✅ Pilinstellingen opgeslagen!');
-}
-function registreerPil(status) {
-  pilLog[vandaagStr()] = status;
-  bewaar();
-  const el = document.getElementById('pil-vandaag-status');
-  el.textContent = status==='genomen' ? '✅ Pil geregistreerd als genomen.' : '❌ Gemiste pil geregistreerd.';
-  el.style.color = status==='genomen' ? 'var(--groen)' : 'var(--rood)';
-}
-
-// ── Medicatie ─────────────────────────────────────────────
-function voegMedicatieToe() {
-  const naam = document.getElementById('med-naam').value.trim();
-  if(!naam) { alert('Vul een medicijnnaam in.'); return; }
-  tijdelijkeMed.push({ naam, dosering: document.getElementById('med-dosering').value.trim(), tijdstip: document.getElementById('med-tijdstip').value, reden: document.getElementById('med-reden').value.trim() });
-  document.getElementById('med-naam').value=''; document.getElementById('med-dosering').value=''; document.getElementById('med-reden').value='';
-  renderTijdelijkeMed();
-}
-function renderTijdelijkeMed() {
-  const el = document.getElementById('med-lijst-vandaag');
-  el.innerHTML = tijdelijkeMed.map((m,i)=>`<div class="med-item"><div class="med-item-info"><div class="med-item-naam">💊 ${m.naam} ${m.dosering}</div><div class="med-item-detail">${m.tijdstip}${m.reden?' · '+m.reden:''}</div></div><button class="med-verwijder" onclick="verwijderTijdelijkeMed(${i})">🗑</button></div>`).join('');
-}
-function verwijderTijdelijkeMed(i) { tijdelijkeMed.splice(i,1); renderTijdelijkeMed(); }
-function slaanOpMedicatie() {
-  if(!tijdelijkeMed.length) { alert('Voeg eerst medicatie toe.'); return; }
-  const datum = vandaagStr();
-  if(!medicatie[datum]) medicatie[datum]=[];
-  medicatie[datum].push(...tijdelijkeMed);
-  bewaar(); tijdelijkeMed=[]; renderTijdelijkeMed();
-  alert('✅ Medicatie opgeslagen!');
-}
-
-// ── Voorspelling ──────────────────────────────────────────
-function berekenVoorspelling() {
-  if(!cycli.length) return null;
-  const laatste = cycli[cycli.length-1];
-  const start = parseDat(laatste.datum);
-  let gemLengte = laatste.lengte;
-  if(cycli.length>=2) gemLengte = Math.round(cycli.reduce((s,c)=>s+c.lengte,0)/cycli.length);
-  const volgende = addD(start,gemLengte), ovulatie = addD(start,gemLengte-14);
-  const vruchtbaarStart=addD(ovulatie,-5), vruchtbaarEind=addD(ovulatie,1);
-  const nu=new Date(), dagInCyclus=dagVerschil(start,nu)+1;
-  let fase = dagInCyclus<=laatste.duur?'menstruatie':dagInCyclus<=gemLengte-14-5?'follikel':dagInCyclus<=gemLengte-14+1?'ovulatie':'luteaal';
-  return {volgende,ovulatie,vruchtbaarStart,vruchtbaarEind,dagenTot:dagVerschil(nu,volgende),fase,dagInCyclus,gemLengte,laatste};
-}
-
-// ── Overzicht ─────────────────────────────────────────────
-function renderOverzicht() {
-  const el=document.getElementById('overzicht-inhoud');
-  const v=berekenVoorspelling();
-  if(!v){el.innerHTML='<div class="leeg-melding">📝 Voeg eerst een cyclus in.</div>';return;}
-
-  const faseTekst={menstruatie:'🔴 Menstruatie',follikel:'🌱 Follikelfase',ovulatie:'🌿 Ovulatie',luteaal:'🌙 Luteale fase'};
-  const faseUitleg={menstruatie:'Je menstruatie is bezig.',follikel:'Energie neemt toe.',ovulatie:'Vruchtbare periode.',luteaal:'Na ovulatie – PMS kan optreden.'};
-  const dagenTekst=v.dagenTot===0?'Vandaag verwacht!':v.dagenTot>0?`Over ${v.dagenTot} dag${v.dagenTot===1?'':'en'}`:`${Math.abs(v.dagenTot)} dag${Math.abs(v.dagenTot)===1?'':'en'} geleden verwacht`;
-
-  const namen={buik:'🤕 Buikpijn',stemming:'😤 Stemming',vermoeid:'😴 Vermoeid'};
-  const klachtenBadges=Object.entries(v.laatste.klachten||{}).map(([k,i])=>`<span class="badge">${namen[k]} (${i})</span>`).join('');
-  const duurTekst = v.laatste.eind ? `${v.laatste.duur} dagen (${nlDatum(v.laatste.datum,{day:'numeric',month:'short'})} – ${nlDatum(v.laatste.eind,{day:'numeric',month:'short'})})` : `${v.laatste.duur} dagen`;
-
-  // Welzijn vandaag / laatste
-  const w = welzijn[v.laatste.datum] || welzijn[vandaagStr()];
-  let welzijnHtml = '';
-  if(w) {
-    welzijnHtml = `<div class="kaart"><h2>🌿 Welzijn (${nlDatum(Object.keys(welzijn).sort().reverse()[0],{day:'numeric',month:'short'})})</h2>
-      <div class="welzijn-grid">
-        <div class="welzijn-kaartje"><div class="welzijn-label">⚡ Fysiek</div><div class="welzijn-waarde">${w.fysiek}/10</div><div class="schaal-balk"><div class="schaal-balk-inner" style="width:${w.fysiek*10}%"></div></div></div>
-        ${w.mentaal&&w.mentaal.length?`<div class="welzijn-kaartje"><div class="welzijn-label">🧠 Mentaal</div><div class="welzijn-waarde" style="font-size:.8em">${w.mentaal.join(', ')}</div></div>`:''}
-        ${w.emotioneel&&w.emotioneel.length?`<div class="welzijn-kaartje"><div class="welzijn-label">💜 Emotioneel</div><div class="welzijn-waarde" style="font-size:.8em">${w.emotioneel.join(', ')}</div></div>`:''}
-        ${w.behoefte&&w.behoefte.length?`<div class="welzijn-kaartje"><div class="welzijn-label">🙏 Behoefte</div><div class="welzijn-waarde" style="font-size:.8em">${w.behoefte.join(', ')}</div></div>`:''}
-      </div></div>`;
-  }
-
-  // Pil
-  let pilHtml='';
-  if(pilConfig){
-    const vp=pilLog[vandaagStr()];
-    const pilStatus=vp==='genomen'?'<span class="badge groen">✅ Vandaag genomen</span>':vp==='gemist'?'<span class="badge rood">❌ Vandaag gemist</span>':'<span class="badge">Nog niet geregistreerd</span>';
-    pilHtml=`<div class="kaart"><h2>🩺 Pil</h2><div class="info-rij"><span>Type</span><span class="waarde">${pilConfig.type}</span></div><div class="info-rij"><span>Inname</span><span class="waarde">${pilConfig.tijdstip}</span></div><div class="info-rij"><span>Vandaag</span><span>${pilStatus}</span></div></div>`;
-  }
-
-  // Medicatie
-  let medHtml='';
-  const mv=medicatie[vandaagStr()];
-  if(mv&&mv.length) medHtml=`<div class="kaart"><h2>💊 Medicatie vandaag</h2>${mv.map(m=>`<div class="info-rij"><span>${m.naam} ${m.dosering}</span><span class="waarde">${m.tijdstip}</span></div>`).join('')}</div>`;
-
-  el.innerHTML=`
-    <div class="voorspelling-box">
-      <div class="klein">Volgende menstruatie verwacht</div>
-      <div class="groot">${v.volgende.toLocaleDateString('nl-NL',{day:'numeric',month:'long'})}</div>
-      <div class="klein">${dagenTekst}</div>
-    </div>
-    <div class="kaart">
-      <h2>🔄 Huidige fase</h2>
-      <div class="fase-indicator">
-        <div class="fase menstruatie ${v.fase==='menstruatie'?'huidig':''}">🔴<br>Mens.</div>
-        <div class="fase follikel ${v.fase==='follikel'?'huidig':''}">🌱<br>Follikel</div>
-        <div class="fase ovulatie ${v.fase==='ovulatie'?'huidig':''}">🌿<br>Ovulatie</div>
-        <div class="fase luteaal ${v.fase==='luteaal'?'huidig':''}">🌙<br>Luteaal</div>
-      </div>
-      <div class="melding">${faseTekst[v.fase]}: ${faseUitleg[v.fase]}</div>
-      <div class="info-rij"><span>Dag in cyclus</span><span class="waarde">Dag ${Math.max(1,v.dagInCyclus)} van ${v.gemLengte}</span></div>
-      <div class="info-rij"><span>Duur laatste menstruatie</span><span class="waarde">${duurTekst}</span></div>
-      <div class="info-rij"><span>Ovulatiedatum</span><span class="waarde">${v.ovulatie.toLocaleDateString('nl-NL',{day:'numeric',month:'short'})}</span></div>
-      <div class="info-rij"><span>Vruchtbare periode</span><span class="waarde">${v.vruchtbaarStart.toLocaleDateString('nl-NL',{day:'numeric',month:'short'})} – ${v.vruchtbaarEind.toLocaleDateString('nl-NL',{day:'numeric',month:'short'})}</span></div>
-      <div class="info-rij"><span>Gem. cycluslengte</span><span class="waarde">${v.gemLengte} dagen</span></div>
-    </div>
-    ${klachtenBadges?`<div class="kaart"><h2>💊 Klachten</h2>${klachtenBadges}</div>`:''}
-    ${welzijnHtml}${pilHtml}${medHtml}`;
-}
-
-// ── Kalender ──────────────────────────────────────────────
-function renderKalender() {
-  const v=berekenVoorspelling();
-  const jaar=kalDatum.getFullYear(), maand=kalDatum.getMonth();
-  document.getElementById('kal-titel').textContent=new Date(jaar,maand,1).toLocaleDateString('nl-NL',{month:'long',year:'numeric'});
-  const grid=document.getElementById('kal-grid'); grid.innerHTML='';
-  ['Ma','Di','Wo','Do','Vr','Za','Zo'].forEach(d=>{const e=document.createElement('div');e.className='dag-header';e.textContent=d;grid.appendChild(e);});
-  const eerstedag=new Date(jaar,maand,1); let blanco=eerstedag.getDay()-1; if(blanco<0)blanco=6;
-  for(let i=0;i<blanco;i++){const e=document.createElement('div');e.className='dag leeg';grid.appendChild(e);}
-  const mensDagen=new Set(),voorDagen=new Set(),ovDagen=new Set(),vrDagen=new Set();
-  cycli.forEach(c=>{const s=parseDat(c.datum);for(let i=0;i<c.duur;i++)mensDagen.add(datStr(addD(s,i)));});
-  if(v){for(let i=0;i<v.laatste.duur;i++)voorDagen.add(datStr(addD(v.volgende,i)));ovDagen.add(datStr(v.ovulatie));for(let d=new Date(v.vruchtbaarStart);d<=v.vruchtbaarEind;d.setDate(d.getDate()+1))vrDagen.add(datStr(new Date(d)));}
-  const vStr=vandaagStr(), totaal=new Date(jaar,maand+1,0).getDate();
-  for(let dag=1;dag<=totaal;dag++){
-    const ds=datStr(new Date(jaar,maand,dag));
-    const el=document.createElement('div'); el.className='dag'; el.textContent=dag;
-    if(mensDagen.has(ds))el.classList.add('menstruatie');
-    else if(voorDagen.has(ds))el.classList.add('voorspeld');
-    else if(ovDagen.has(ds))el.classList.add('ovulatie');
-    else if(vrDagen.has(ds))el.classList.add('vruchtbaar');
-    if(welzijn[ds])el.classList.add('heeft-data');
-    if(ds===vStr)el.classList.add('vandaag');
-    grid.appendChild(el);
-  }
-}
-function vorigeKalMaand(){kalDatum.setMonth(kalDatum.getMonth()-1);renderKalender();}
-function volgendeKalMaand(){kalDatum.setMonth(kalDatum.getMonth()+1);renderKalender();}
-
-// ── Geschiedenis cycli ────────────────────────────────────
-function renderCycliGesch() {
-  const el=document.getElementById('gesch-cycli');
-  if(!cycli.length){el.innerHTML='<div class="leeg-melding">Nog geen cycli opgeslagen.</div>';return;}
-  const namen={buik:'🤕 Buikpijn',stemming:'😤 Stemming',vermoeid:'😴 Vermoeid'};
-  el.innerHTML=[...cycli].reverse().map((c,i)=>{
-    const idx=cycli.length-1-i;
-    const klachten=Object.entries(c.klachten||{}).map(([k,v])=>`<span class="badge">${namen[k]} (${v})</span>`).join('');
-    const periode=c.eind?`${nlDatum(c.datum,{day:'numeric',month:'short'})} – ${nlDatum(c.eind,{day:'numeric',month:'short'})} (${c.duur} dgn)`:`${nlDatum(c.datum,{day:'numeric',month:'short'})} · ${c.duur} dgn`;
-    return`<div class="cyclus-item"><div class="cyclus-item-top"><div><div class="cyclus-datum">🌸 ${nlDatum(c.datum)}</div><div class="cyclus-info">${periode} · Cyclus ${c.lengte} dgn</div>${klachten?`<div style="margin-top:5px">${klachten}</div>`:''} ${c.notitie?`<div style="font-size:.78em;color:var(--grijs);margin-top:4px">📝 ${c.notitie}</div>`:''}</div><button class="delete-btn" onclick="verwijderCyclus(${idx})">🗑</button></div></div>`;
-  }).join('');
-}
-function verwijderCyclus(idx){if(!confirm('Cyclus verwijderen?'))return;cycli.splice(idx,1);bewaar();renderCycliGesch();}
-
-// ── Geschiedenis welzijn ──────────────────────────────────
-function renderWelzijnGesch() {
-  const el=document.getElementById('gesch-welzijn');
-  const keys=Object.keys(welzijn).sort().reverse();
-  if(!keys.length){el.innerHTML='<div class="leeg-melding">Nog geen welzijn opgeslagen.</div>';return;}
-  el.innerHTML=keys.map(datum=>{
-    const w=welzijn[datum];
-    return`<div class="cyclus-item">
-      <div class="cyclus-datum">🌿 ${nlDatum(datum)}</div>
-      <div class="welzijn-grid" style="margin-top:8px">
-        <div class="welzijn-kaartje"><div class="welzijn-label">⚡ Fysiek</div><div class="welzijn-waarde">${w.fysiek}/10</div><div class="schaal-balk"><div class="schaal-balk-inner" style="width:${w.fysiek*10}%"></div></div></div>
-        ${w.mentaal&&w.mentaal.length?`<div class="welzijn-kaartje"><div class="welzijn-label">🧠 Mentaal</div><div class="welzijn-waarde" style="font-size:.78em;line-height:1.4">${w.mentaal.join(', ')}</div></div>`:''}
-        ${w.emotioneel&&w.emotioneel.length?`<div class="welzijn-kaartje"><div class="welzijn-label">💜 Emotioneel</div><div class="welzijn-waarde" style="font-size:.78em;line-height:1.4">${w.emotioneel.join(', ')}</div></div>`:''}
-        ${w.behoefte&&w.behoefte.length?`<div class="welzijn-kaartje"><div class="welzijn-label">🙏 Behoefte</div><div class="welzijn-waarde" style="font-size:.78em;line-height:1.4">${w.behoefte.join(', ')}</div></div>`:''}
-      </div>
-    </div>`;
-  }).join('');
-}
-
-// ── Geschiedenis medicatie ────────────────────────────────
-function renderMedGesch() {
-  const el=document.getElementById('gesch-medicatie');
-  const keys=Object.keys(medicatie).sort().reverse();
-  if(!keys.length){el.innerHTML='<div class="leeg-melding">Nog geen medicatie opgeslagen.</div>';return;}
-  el.innerHTML=keys.map(datum=>`<div class="med-dag-item"><div class="med-dag-datum">📅 ${nlDatum(datum)}</div>${medicatie[datum].map(m=>`<div class="med-entry"><span>💊 ${m.naam} ${m.dosering} – ${m.tijdstip}</span>${m.reden?`<span style="color:var(--grijs);font-size:.78em">${m.reden}</span>`:''}</div>`).join('')}</div>`).join('');
-}
-
-// ── Geschiedenis pil ──────────────────────────────────────
-function renderPilGesch() {
-  const el=document.getElementById('gesch-pil');
-  const keys=Object.keys(pilLog).sort().reverse();
-  if(!keys.length){el.innerHTML='<div class="leeg-melding">Nog geen pilregistratie opgeslagen.</div>';return;}
-  const genomen=keys.filter(k=>pilLog[k]==='genomen').length, gemist=keys.filter(k=>pilLog[k]==='gemist').length;
-  el.innerHTML=`<div class="kaart"><h2>📊 Samenvatting</h2><div class="info-rij"><span>Genomen</span><span class="waarde" style="color:var(--groen)">✅ ${genomen}×</span></div><div class="info-rij"><span>Gemist</span><span class="waarde" style="color:var(--rood)">❌ ${gemist}×</span></div>${pilConfig?`<div class="info-rij"><span>Type pil</span><span class="waarde">${pilConfig.type}</span></div>`:''}</div>`
-  +keys.map(datum=>`<div class="cyclus-item" style="padding:10px 13px"><div class="cyclus-item-top"><div class="cyclus-datum">${nlDatum(datum)}</div>${pilLog[datum]==='genomen'?'<span class="badge groen">✅ Genomen</span>':'<span class="badge rood">❌ Gemist</span>'}</div></div>`).join('');
-}
-
-// ── Init ──────────────────────────────────────────────────
-document.getElementById('invoer-start').value=vandaagStr();
-if(pilConfig){
-  document.getElementById('pil-aan').checked=true;
-  document.getElementById('pil-instellingen').style.display='block';
-  document.getElementById('pil-vandaag-sectie').style.display='block';
-  document.getElementById('pil-type').value=pilConfig.type;
-  document.getElementById('pil-stopweek').checked=pilConfig.stopweek;
-  document.getElementById('pil-tijdstip').value=pilConfig.tijdstip;
-  const vp=pilLog[vandaagStr()];
-  if(vp){const e=document.getElementById('pil-vandaag-status');e.textContent=vp==='genomen'?'✅ Pil al geregistreerd.':'❌ Gemiste pil geregistreerd.';e.style.color=vp==='genomen'?'var(--groen)':'var(--rood)';}
-}
-updateSchaal('fysiek',5);
-</script>
-</body>
-</html>
+.dag.menstruatie { background: #fadbd8
